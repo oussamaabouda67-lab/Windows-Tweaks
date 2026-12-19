@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Language](https://img.shields.io/badge/language-Batch%20%2F%20CMD-4EAA25?logo=gnubash&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Version](https://img.shields.io/badge/version-1.0.0-orange)
+![Version](https://img.shields.io/badge/version-1.1.0-orange)
 
 [Features](#-features) · [Usage](#-usage) · [Safety](#-safety) · [FAQ](#-faq) · [Author](#-author)
 
@@ -23,21 +23,33 @@ No installation. No dependencies. No third-party downloads. Just one `.bat` file
 
 ## ✨ Features
 
-| # | Module | What it does |
-|---|--------|--------------|
-| 1 | **Full Auto Optimization** | Runs the recommended set of tweaks in one go, with a restore point first |
-| 2 | **Clean junk files** | Temp folders, thumbnail cache, Windows Update cache, crash dumps, error reports, Recycle Bin, DNS cache |
-| 3 | **Repair Windows** | `DISM /RestoreHealth`, `SFC /scannow`, component cleanup, online disk scan |
-| 4 | **Performance tweaks** | High Performance power plan, faster shutdown, no startup delay, Game DVR off, background apps off, lighter animations, NTFS last-access off |
-| 5 | **Privacy & debloat** | Disables ad ID, suggestions, silent app installs, web results in search, reduces telemetry |
-| 6 | **Fix network** | Flush DNS, reset Winsock and TCP/IP, reset auto-tuning |
-| 7 | **Optimize drive** | TRIM for SSD or defrag for HDD, detected automatically |
-| 8 | **Reset Windows Update** | Rebuilds `SoftwareDistribution` and `catroot2` |
-| 9 | **Restore point** | Creates a system restore point before you change anything |
-| 0 | **Undo tweaks** | Returns the changed settings to Windows defaults |
-| S | **System info** | OS, CPU, RAM and free disk space |
+The tool has a full menu with 12 sections:
+
+| # | Section | What it does |
+|---|---------|--------------|
+| 0 | **Create Restore Point** | Safety snapshot before you change anything |
+| 1 | **Optimize OS** | Full auto optimization, junk cleaner, performance tweaks, drive optimization, undo |
+| 2 | **Disk Tools** | CHKDSK scan/fix, TRIM/defrag, disk health, volumes, Disk Cleanup |
+| 3 | **Advanced Tools** | System info, battery report, startup list, services, event log errors, Windows features |
+| 4 | **Repair OS** | DISM, SFC, Windows Update reset, network reset, icon cache, Store reset, re-register apps |
+| 5 | **Security & Privacy** | Defender update/scans/status, firewall, privacy and debloat tweaks, UAC status |
+| 6 | **Drivers Manager** | List, backup and restore drivers, scan hardware, find problem devices |
+| 7 | **Silent Apps Installer** | Install popular apps silently with Winget, upgrade all apps |
+| 8 | **Maintenance Tools** | Clear event logs, rebuild counters/search index/font cache, restart Explorer, memory diagnostic |
+| 9 | **User Accounts Manager** | List, create, delete users, passwords, admin rights, enable/disable |
+| 10 | **Windows Tweaks (Performance & UI)** | File extensions, hidden files, classic context menu, taskbar alignment, dark mode |
+| 11 | **Windows & Office Licensing** | Change Windows edition, check activation, use your own product key for Windows and Office |
 
 Extra: automatic admin elevation, daily log files in `logs/`, clean colored menu.
+
+### 🔑 About licensing (section 11)
+
+This tool does **not** include cracks, KMS emulators or any activation bypass. It offers the legitimate tools:
+
+- Switch the Windows edition (Home, Pro, Enterprise, Education ...) using Microsoft's public generic keys. This changes the edition only; it does not activate it.
+- Check Windows and Office activation status.
+- Read the OEM key stored in your BIOS.
+- Activate Windows and Office with **your own genuine product key**.
 
 ## 🚀 Usage
 
@@ -81,7 +93,7 @@ Scripts that change registry values and services sometimes trigger heuristic war
 ## 🗺️ Roadmap
 
 - [ ] Optional service tuning profile (Gaming / Office)
-- [ ] Startup programs manager
+- [ ] Startup programs manager (enable/disable)
 - [ ] Arabic and French menu languages
 - [ ] PowerShell GUI version
 
