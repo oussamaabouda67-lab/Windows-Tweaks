@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Language](https://img.shields.io/badge/language-Batch%20%2F%20CMD-4EAA25?logo=gnubash&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Version](https://img.shields.io/badge/version-1.1.0-orange)
+![Version](https://img.shields.io/badge/version-1.2.0-orange)
 
 [Features](#-features) · [Usage](#-usage) · [Safety](#-safety) · [FAQ](#-faq) · [Author](#-author)
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.0 - 2026-12-19
+- New colored console UI: green title, cyan separators, red exit, yellow prompt.
+- Window title now shows Administrator: Chabab Oussama - Windows Tweaks.
+
 ## v1.1.0 - 2026-12-19
 - New 12-section menu: Optimize, Disk, Advanced, Repair, Security, Drivers, Apps, Maintenance, Users, Tweaks, Licensing.
 - Drivers Manager: backup and restore with pnputil.
